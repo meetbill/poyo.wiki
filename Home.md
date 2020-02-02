@@ -30,3 +30,27 @@ hooks:
       timeout: 300
       runas: root
 ```
+
+## 使用
+
+> poyo
+```python
+import codecs
+
+from poyo import parse_string
+
+with codecs.open("tests/appspec.yml", encoding="utf-8") as ymlfile:
+    ymlstring = ymlfile.read()
+
+config = parse_string(ymlstring)
+print config
+```
+
+> yaml 库使用，依赖 C 库
+```
+import yaml
+
+ymlfile = open("./tests/appspec.yml", 'r')
+config = yaml.load(ymlfile)
+print config
+```
