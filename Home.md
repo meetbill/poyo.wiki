@@ -54,4 +54,12 @@ import yaml
 ymlfile = open("./tests/appspec.yml", 'r')
 config = yaml.load(ymlfile)
 print config
+
+或者
+import yaml
+
+ymlfile = open("./tests/appspec.yml", 'r')
+ymlstring = ymlfile.read()
+config = yaml.load(ymlstring)
+print config
 ```
