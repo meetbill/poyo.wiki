@@ -42,6 +42,7 @@ from poyo import parse_string
 with codecs.open("tests/appspec.yml", encoding="utf-8") as ymlfile:
     ymlstring = ymlfile.read()
 
+# 即字符串解析为 dict
 config = parse_string(ymlstring)
 print config
 ```
